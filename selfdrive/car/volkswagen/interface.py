@@ -91,7 +91,7 @@ class CarInterface(CarInterfaceBase):
     ret.startingState = True
     ret.startAccel = 0.5
     ret.vEgoStarting = 0.1
-    ret.vEgoStopping = 0.5
+    ret.vEgoStopping = 0.3
     ret.longitudinalTuning.kpV = [0.1]
     ret.longitudinalTuning.kiV = [0.0]
 
