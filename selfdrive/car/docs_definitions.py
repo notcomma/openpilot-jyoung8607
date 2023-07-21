@@ -116,6 +116,7 @@ class CarHarness(EnumBase):
   mazda = BaseCarHarness("Mazda connector")
   ford_q3 = BaseCarHarness("Ford Q3 connector")
   ford_q4 = BaseCarHarness("Ford Q4 connector")
+  psyonix = BaseCarHarness("Psyonix connector")
 
 
 class Device(EnumBase):
