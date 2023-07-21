@@ -15,3 +15,7 @@ if [ -z "$PASSIVE" ]; then
 fi
 
 export STAGING_ROOT="/data/safe_staging"
+
+# FIXME: development only, UDS fingerprinting needed for upstream
+export SKIP_FW_QUERY=1
+export FINGERPRINT="PSYONIX OCTANE 1ST GEN"
