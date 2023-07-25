@@ -11,7 +11,6 @@ class CarInterface(CarInterfaceBase):
     ret.radarUnavailable = True  # No radar point data available from the vehicle
     ret.safetyConfigs = [get_safety_config(car.CarParams.SafetyModel.psyonix)]
     ret.pcmCruise = True  # Cruise-enabled state is controlled by the vehicle
-    ret.dashcamOnly = True  # Don't try to instantiate CarController or generate docs
 
     # Starter values for lateral tuning
 
